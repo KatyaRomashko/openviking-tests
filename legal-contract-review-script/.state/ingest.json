@@ -1,0 +1,8 @@
+{
+  "root_uri": "viking://resources/contract",
+  "contract_path": "demo/legal-contract-review-script/data/contract",
+  "document_id": "MSA-2026-0042",
+  "estimated_tokens_l2_full": 6888,
+  "ingested_at": "2026-06-23T12:00:00Z",
+  "note": "L0/L1 may still be generating; run npm run demo:wait"
+}

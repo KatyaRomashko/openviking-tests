@@ -1,0 +1,34 @@
+# EMPLOYMENT AGREEMENT
+
+## Article 1: Definitions
+1.1 "Employee" means the individual named in the offer letter.
+1.2 "Employer" means the company named in the offer letter.
+1.3 "Confidential Information" includes all trade secrets, business plans, financial data, customer lists, and technical information.
+
+## Article 2: Term of Employment
+2.1 The term of employment shall commence on the Start Date and continue until terminated by either party in accordance with this Agreement.
+2.2 Either party may terminate this Agreement at any time with 30 days' written notice.
+
+## Article 3: Duties and Responsibilities
+3.1 The Employee shall perform the duties assigned by the Employer and shall devote full time and attention to the business of the Employer.
+3.2 The Employee shall comply with all applicable laws and regulations.
+
+## Article 4: Compensation and Benefits
+4.1 Base Salary: $120,000 per year, payable in bi-weekly installments.
+4.2 Bonus: Performance-based bonus up to 15% of base salary.
+4.3 Benefits: Health insurance, 401(k) matching, 20 days paid time off.
+
+## Article 5: Confidentiality
+5.1 The Employee shall not disclose any Confidential Information to third parties.
+5.2 This obligation survives termination of employment indefinitely.
+
+## Article 6: Intellectual Property
+6.1 Any inventions or work products created during employment are the sole property of the Employer.
+6.2 The Employee assigns all rights to such property to the Employer.
+
+## Article 7: Non-Compete
+7.1 The Employee agrees not to engage in any business that competes with the Employer during employment and for 12 months after termination.
+7.2 Geographic scope: United States.
+
+## Article 8: Governing Law
+8.1 This Agreement shall be governed by the laws of the State of Delaware.

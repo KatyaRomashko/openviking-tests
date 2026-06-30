@@ -1,0 +1,32 @@
+[
+  {
+    "id": "liability-cap",
+    "question": "What is the aggregate liability cap, and are confidentiality breaches excluded from the cap?",
+    "expected_articles": ["08"],
+    "expected_layers": ["L0 find", "L1 overview article-08", "L2 clause 8.1 and 8.2"]
+  },
+  {
+    "id": "gdpr-breach",
+    "question": "How quickly must Nordvik notify Acme of a personal data breach under GDPR?",
+    "expected_articles": ["06"],
+    "expected_layers": ["L0 find", "L1 overview article-06", "L2 clause 6.3"]
+  },
+  {
+    "id": "termination-fees",
+    "question": "What are the early termination fees if Acme terminates for convenience?",
+    "expected_articles": ["09"],
+    "expected_layers": ["L0 find", "L1 overview article-09", "L2 clause 9.2"]
+  },
+  {
+    "id": "ip-assignment",
+    "question": "Who owns custom code developed solely for Acme under this MSA?",
+    "expected_articles": ["04"],
+    "expected_layers": ["L0 find", "L1 overview article-04", "L2 clause 4.2"]
+  },
+  {
+    "id": "arbitration",
+    "question": "What dispute resolution mechanism applies and where is arbitration seated?",
+    "expected_articles": ["15", "16"],
+    "expected_layers": ["L0 find", "L1 overview article-15", "L2 clause 15.2"]
+  }
+]

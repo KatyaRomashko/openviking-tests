@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__openviking__add_resource",
+      "Bash(curl *)",
+      "mcp__openviking__remember",
+      "mcp__openviking__read",
+      "mcp__openviking__write",
+      "mcp__openviking__list",
+      "mcp__openviking__search"
+    ]
+  }
+}

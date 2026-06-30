@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__openviking__search",
+      "mcp__openviking__list",
+      "mcp__openviking__read",
+      "mcp__openviking__remember"
+    ]
+  }
+}

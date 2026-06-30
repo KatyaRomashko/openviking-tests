@@ -1,0 +1,80 @@
+{
+  "document": "Acme Corp \u2194 Nordvik Cloud \u2014 Master Services Agreement",
+  "document_id": "MSA-2026-0042",
+  "effective_date": "2026-01-15",
+  "parties": [
+    "Acme Corp (Customer)",
+    "Nordvik Cloud Ltd (Vendor)"
+  ],
+  "scale": "quick",
+  "target_pages": 15,
+  "articles": [
+    {
+      "id": "01",
+      "title": "Definitions and Interpretation",
+      "directory": "article-01-definitions-and-interpretation",
+      "clause_count": 2,
+      "chars": 2718,
+      "estimated_pages": 0.9
+    },
+    {
+      "id": "02",
+      "title": "Services and Scope of Work",
+      "directory": "article-02-services-and-scope-of-work",
+      "clause_count": 3,
+      "chars": 3772,
+      "estimated_pages": 1.3
+    },
+    {
+      "id": "03",
+      "title": "Fees, Invoicing, and Payment",
+      "directory": "article-03-fees-invoicing-and-payment",
+      "clause_count": 3,
+      "chars": 3732,
+      "estimated_pages": 1.2
+    },
+    {
+      "id": "04",
+      "title": "Intellectual Property",
+      "directory": "article-04-intellectual-property",
+      "clause_count": 3,
+      "chars": 3710,
+      "estimated_pages": 1.2
+    },
+    {
+      "id": "05",
+      "title": "Confidentiality",
+      "directory": "article-05-confidentiality",
+      "clause_count": 2,
+      "chars": 2523,
+      "estimated_pages": 0.8
+    },
+    {
+      "id": "06",
+      "title": "Data Protection and Privacy",
+      "directory": "article-06-data-protection-and-privacy",
+      "clause_count": 3,
+      "chars": 3736,
+      "estimated_pages": 1.2
+    },
+    {
+      "id": "07",
+      "title": "Warranties and Disclaimers",
+      "directory": "article-07-warranties-and-disclaimers",
+      "clause_count": 2,
+      "chars": 2565,
+      "estimated_pages": 0.9
+    },
+    {
+      "id": "08",
+      "title": "Limitation of Liability and Indemnification",
+      "directory": "article-08-limitation-of-liability-and-indemnification",
+      "clause_count": 3,
+      "chars": 3779,
+      "estimated_pages": 1.3
+    }
+  ],
+  "total_chars": 27552,
+  "estimated_tokens_l2_full": 6888,
+  "estimated_pages": 9.2
+}

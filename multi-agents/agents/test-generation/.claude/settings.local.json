@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__openviking__read",
+      "mcp__openviking__list",
+      "mcp__openviking__write",
+      "Read(//Users/kromashk/Desktop/OV Test/multi-agents/project/**)",
+      "Bash(python -m pytest tests/test_app.py -v)",
+      "Bash(python3 -m pytest tests/test_app.py -v)",
+      "Bash(python3 -m unittest discover -s tests -v)"
+    ]
+  }
+}
